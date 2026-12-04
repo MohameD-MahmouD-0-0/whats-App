@@ -1,16 +1,22 @@
-# untitled
+# WhatsApp UI Clone
 
-A new Flutter project.
+WhatsApp-style chat interface built with Flutter.
 
-## Getting Started
+## Tech stack
 
-This project is a starting point for a Flutter application.
+- Flutter and Dart
+- flutter_bloc and Provider
+- flutter_screenutil
 
-A few resources to get you started if this is your first Flutter project:
+## Getting started
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```bash
+git clone <this repository>
+cd <project folder>
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+
+Mohamed Mahmoud, junior Flutter developer. [LinkedIn](https://www.linkedin.com/in/mohamed-mahmoud-8183a9252)
